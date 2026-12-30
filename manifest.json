@@ -1,0 +1,9 @@
+{
+    "id":  "large-attachment-scout",
+    "name":  "Large Attachment Scout",
+    "minAppVersion":  "1.5.0",
+    "description":  "Find vault files larger than 10 MB.",
+    "author":  "Wave879",
+    "isDesktopOnly":  false,
+    "version":  "0.1.0"
+}
